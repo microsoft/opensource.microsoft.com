@@ -25,7 +25,7 @@
     "eslint": "9.39.5",
     "eslint-config-next": "16.4.6",
     "postcss": "8.5.32",
-    "sass": "1.108.2",
+    "sass": "1.109.0",
     "serve": "14.2.8",
     "typescript": "6.0.3"
   },
